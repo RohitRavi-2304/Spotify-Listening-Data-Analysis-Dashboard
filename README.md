@@ -3,11 +3,16 @@
 This Spotify Listening Analysis Dashboard provides a detailed visualization of a user’s music listening behavior using data extracted from Spotify. Built using Power BI, the dashboard analyzes patterns in listening time, platform usage, artist popularity, and hourly engagement to reveal valuable insights about user habits.
 
 📸 Dashboard Preview
+<img width="1203" height="794" alt="image" src="https://github.com/user-attachments/assets/970d772c-c172-41b3-98b7-353b976f91c7" />
+
 🧩 Data Model View
+<img width="1425" height="591" alt="image" src="https://github.com/user-attachments/assets/cf52d4d9-aa14-4adb-8909-44d16146e4e6" />
 
 🎵 Album-Level Analysis
+<img width="1190" height="789" alt="image" src="https://github.com/user-attachments/assets/45821e4d-e880-4ed1-aa3e-555e41ee5e36" />
 
 ⏰ Listening Patterns (Hour vs Day)
+<img width="1197" height="794" alt="image" src="https://github.com/user-attachments/assets/fafb0027-fe03-402d-b17c-320413a69457" />
 
 📈 Overall Summary Dashboard
 
